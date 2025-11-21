@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+}
+
+.caixa {    
+    display: flex;    
+    background-color: cyan;        
+    height: 250px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.quadradinho { 
+    background-color: magenta;    
+    width: 100px;
+    height: 100px;        
+}
